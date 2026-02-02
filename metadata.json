@@ -1,0 +1,5 @@
+{
+  "name": "AI Tutor Pak Tio",
+  "description": "An AI-powered personal tutor that answers questions about Python and Machine Learning based on uploaded course materials. It helps with code, debugging, and project grading, all in simple language for high school students.",
+  "requestFramePermissions": []
+}
